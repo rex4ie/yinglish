@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test')
+﻿const {test,expect}=require('@playwright/test')
 test('search, goal, scoring, replay and restart', async ({page})=>{
   await page.route('**/iframe_api',r=>r.fulfill({body:`
     window.YT={Player:class {
@@ -10,6 +10,7 @@ test('search, goal, scoring, replay and restart', async ({page})=>{
     }}
     window.onYouTubeIframeAPIReady()
   `}))
+  await page.route('**/api/captions?*',r=>r.fulfill({status:502}))
   await page.route('**/api/youtube?*',r=>r.fulfill({json:r.request().url().includes('?q=')?
     [{id:'arj7oStGLkU',title:'Sample talk'}]:
     Array.from({length:10},(_,i)=>({offset:i*3,duration:2,text:'I listen!'}))}))
@@ -48,3 +49,4 @@ test('live search and English captions',async({request})=>{
   const cues=await request.get('/api/youtube?id=arj7oStGLkU')
   expect((await cues.json()).length).toBeGreaterThan(30)
 })
+
