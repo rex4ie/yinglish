@@ -20,3 +20,5 @@ Example input
 
     0:03 Welcome to the show.
     0:06 What are we learning today?
+
+[Open Yinglish](https://yinglish-rex4ie.vercel.app). The three featured US presidential speeches include saved timed captions. Captions may contain transcription errors. YouTube has rate-limited automatic caption requests on Vercel during testing. Local requests succeeded.

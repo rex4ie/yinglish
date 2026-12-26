@@ -4,11 +4,10 @@
   "description": "YouTube listening practice",
   "scripts": {
     "test": "playwright test",
-    "start": "node server.js"
+    "start": "node local.js"
   },
   "type": "commonjs",
   "dependencies": {
-    "youtube-sr": "^4.3.12",
     "youtube-transcript-plus": "^2.0.6"
   },
   "devDependencies": {

@@ -1,9 +1,8 @@
 ﻿const $ = id => document.getElementById(id)
 const samples = [
-  ['arj7oStGLkU','Inside the mind of a master procrastinator','Tim Urban'],
-  ['H14bBuluwB8','Grit: The power of passion and perseverance','Angela Duckworth'],
-  ['8jPQjjsBbIc','How to stay calm when you know you’ll be stressed','Daniel Levitin']
-].map(([id,title,channel])=>({id,title,channel}))
+  ['WZyRbnpGyzQ','The moon speech at Rice University','John F. Kennedy · 1962'],
+  ['VjnygQ02aW4','First inaugural address','Barack Obama · 2009'],
+  ['3s6U8GActdQ','Inaugural address, part two','John F. Kennedy · 1961']].map(([id,title,channel])=>({id,title,channel}))
 let session, player, ready, request
 const normalize = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')
 const random = list => list[Math.floor(Math.random()*list.length)]
@@ -187,5 +186,6 @@ $('back').onclick=()=>{
   $('lesson').hidden=true
   $('home').hidden=false
 }
+
 
 
