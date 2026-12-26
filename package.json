@@ -1,0 +1,17 @@
+{
+  "name": "yinglish",
+  "version": "1.0.0",
+  "description": "YouTube listening practice",
+  "scripts": {
+    "test": "playwright test",
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "youtube-sr": "^4.3.12",
+    "youtube-transcript-plus": "^2.0.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

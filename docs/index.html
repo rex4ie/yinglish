@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yinglish · Listening practice</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
+<body>
+<header><a href="./"><svg width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="12" fill="#6546ea"/><path d="M8 16v4m5-10v16m5-12v8m5-14v20m5-13v6" stroke="white" stroke-width="3" stroke-linecap="round"/></svg>Yinglish</a><button id="help">How it works</button></header>
+<main>
+<section id="home">
+<div class="hero">
+<svg class="art" viewBox="0 0 300 250" aria-hidden="true">
+<g transform="rotate(11 150 125)" stroke="#241c49" stroke-width="6" stroke-linejoin="round">
+<path fill="#ffce66" d="M47 160V118a103 103 0 0 1 206 0v42h-24v-42a79 79 0 0 0-158 0v42Z"/>
+<path fill="#241c49" d="M69 128q-45 0-37 46t49 31m150-77q45 0 37 46t-49 31"/>
+<rect x="60" y="119" width="43" height="102" rx="19" fill="#997dff" transform="rotate(-12 81 170)"/>
+<rect x="197" y="119" width="43" height="102" rx="19" fill="#997dff" transform="rotate(12 218 170)"/>
+<path d="M122 143v15m14-32v48m14-62v75m14-59v44m14-32v20" stroke="#6946ee" stroke-linecap="round"/>
+</g><path fill="#ffb93c" d="m30 43 6 17 17 6-17 6-6 17-6-17-17-6 17-6Z"/><path fill="#6946ee" d="m265 21 5 14 14 5-14 5-5 14-5-14-14-5 14-5Z"/></svg>
+<div><small>ENGLISH LISTENING PRACTICE</small><h1>Listen. Type. <em>Repeat.</em></h1>
+<p>Turn a YouTube video into a fill-in-the-blanks exercise.</p>
+<form id="search"><input type="search" required maxlength="160" id="query" aria-label="Search YouTube or paste a link" placeholder="Search YouTube or paste a link"><button class="primary">Search</button></form>
+<label>Practice goal <input id="goal" type="number" min="1" max="200" value="30" required> phrases</label></div>
+</div>
+<p id="notice" role="status"></p>
+<details id="manual"><summary>Use your own transcript</summary><p>Enter a video link above and paste timestamped lines from YouTube below.</p><textarea id="paste" placeholder="0:04 Welcome to the show.&#10;0:08 Today we're learning English." aria-label="Timestamped transcript"></textarea><button id="importer">Start with transcript</button></details>
+<h2 id="heading">Try a talk</h2><div id="cards"></div>
+</section>
+<section id="lesson" hidden>
+<button id="back">← Choose another video</button>
+<div id="playerWrap"><div id="player"></div></div>
+<div class="row"><strong id="count"></strong><span id="score"></span></div>
+<progress id="progress"></progress><div id="exercise">
+<div class="row"><button id="replay">↻ Replay phrase</button><select aria-label="Playback speed" id="speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1× speed</option></select></div>
+<form id="answer"><div id="phrase"></div><p id="feedback" role="status"></p>
+<div class="row"><button type="button" id="show">Show answer</button><button class="primary" id="check">Check answer</button></div></form>
+</div><button class="primary" id="again" hidden>Practice again</button>
+</section></main>
+<dialog><h2>How it works</h2><p>Search or paste a YouTube link. Choose a goal, then pick a video with English captions.</p><p>Listen to the clip and type the missing word. Press Enter to check, then Enter again to continue. Capitalization and punctuation don’t count.</p><p>Replay as often as you like. Revealed words don’t count toward your score. Short videos may have fewer phrases than your goal.</p><form method="dialog"><button class="primary">Got it</button></form></dialog>
+</body></html>
