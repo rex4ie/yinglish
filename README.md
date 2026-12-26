@@ -22,5 +22,3 @@ Example input
     0:06 What are we learning today?
 
 [Open Yinglish](https://yinglish-rex4ie.vercel.app). The three featured US presidential speeches include saved timed captions. Captions may contain transcription errors. YouTube has rate-limited automatic caption requests on Vercel during testing. Local requests succeeded.
-
-Vercel also runs api/captions.py using yt-dlp for English subtitles. It fetches timestamped JSON3 captions without downloading video or audio. The browser caches successful responses for one hour. The Node endpoint remains the fallback and handles local development.

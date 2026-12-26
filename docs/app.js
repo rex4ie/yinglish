@@ -44,13 +44,7 @@ async function load(params){
   request=new AbortController()
   $('notice').textContent=params.id?'Finding English captions…':'Searching YouTube…'
   try{
-    const options={signal:request.signal}
-    const query=new URLSearchParams(params)
-    let r
-    if(params.id && !samples.some(item=>item.id===params.id)){
-      r=await fetch('/api/captions?'+query,options).catch(()=>null)
-    }
-    if(!r?.ok) r=await fetch('/api/youtube?'+query,options)
+    const r=await fetch('/api/youtube?'+new URLSearchParams(params),{signal:request.signal})
     const data=await r.json()
     if(!r.ok) throw Error(data.error)
     $('notice').textContent=''
@@ -192,7 +186,6 @@ $('back').onclick=()=>{
   $('lesson').hidden=true
   $('home').hidden=false
 }
-
 
 
 
